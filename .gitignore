@@ -19,3 +19,5 @@ venv/
 htmlcov/
 .coverage
 .pytest_cache
+config.bat
+node_modules
